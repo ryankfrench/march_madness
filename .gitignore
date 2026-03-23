@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# App caches
+.cache/
+
+# Simulation outputs (keep sim_results/README.md)
+sim_results/*
+!sim_results/README.md

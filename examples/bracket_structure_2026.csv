@@ -1,0 +1,66 @@
+year,region,seed,team_id,team_name,division
+2026,East,1,E-1,Duke,DUMMY
+2026,East,2,E-2,Connecticut,DUMMY
+2026,East,3,E-3,Michigan St.,DUMMY
+2026,East,4,E-4,Kansas,DUMMY
+2026,East,5,E-5,St. John's,DUMMY
+2026,East,6,E-6,Louisville,DUMMY
+2026,East,7,E-7,UCLA,DUMMY
+2026,East,8,E-8,Ohio St.,DUMMY
+2026,East,9,E-9,TCU,DUMMY
+2026,East,10,E-10,UCF,DUMMY
+2026,East,11,E-11,South Florida,DUMMY
+2026,East,12,E-12,Northern Iowa,DUMMY
+2026,East,13,E-13,California Baptist,DUMMY
+2026,East,14,E-14,North Dakota St.,DUMMY
+2026,East,15,E-15,Furman,DUMMY
+2026,East,16,E-16,Siena,DUMMY
+2026,West,1,W-1,Arizona,DUMMY
+2026,West,2,W-2,Perdue,DUMMY
+2026,West,3,W-3,Gonzaga,DUMMY
+2026,West,4,W-4,Arkansas,DUMMY
+2026,West,5,W-5,Wisconsin,DUMMY
+2026,West,6,W-6,BYU,DUMMY
+2026,West,7,W-7,Miami,DUMMY
+2026,West,8,W-8,Villanova,DUMMY
+2026,West,9,W-9,Utah St.,DUMMY
+2026,West,10,W-10,Missouri,DUMMY
+2026,West,11,W-11,Texas,DUMMY
+2026,West,12,W-12,High Point,DUMMY
+2026,West,13,W-13,Hawaii,DUMMY
+2026,West,14,W-14,Kennesaw St.,DUMMY
+2026,West,15,W-15,Queens University,DUMMY
+2026,West,16,W-16,LIU Brooklyn,DUMMY
+2026,South,1,S-1,Florida,DUMMY
+2026,South,2,S-2,Houston,DUMMY
+2026,South,3,S-3,Illinois,DUMMY
+2026,South,4,S-4,Nebraska,DUMMY
+2026,South,5,S-5,Vanderbilt,DUMMY
+2026,South,6,S-6,North Carolina,DUMMY
+2026,South,7,S-7,St. Mary's,DUMMY
+2026,South,8,S-8,Clemson,DUMMY
+2026,South,9,S-9,Iowa,DUMMY
+2026,South,10,S-10,Texas AM,DUMMY
+2026,South,11,S-11,VCU,DUMMY
+2026,South,12,S-12,McNeese,DUMMY
+2026,South,13,S-13,Troy,DUMMY
+2026,South,14,S-14,Pennsylvania,DUMMY
+2026,South,15,S-15,Idaho,DUMMY
+2026,South,16,S-16,Prairie View A,DUMMY
+2026,Midwest,1,MW-1,Michigan,DUMMY
+2026,Midwest,2,MW-2,Iowa St.,DUMMY
+2026,Midwest,3,MW-3,Virginia,DUMMY
+2026,Midwest,4,MW-4,Alabama,DUMMY
+2026,Midwest,5,MW-5,Texas Tech,DUMMY
+2026,Midwest,6,MW-6,Tennesee,DUMMY
+2026,Midwest,7,MW-7,Kentucky,DUMMY
+2026,Midwest,8,MW-8,Georgia,DUMMY
+2026,Midwest,9,MW-9,Saint Louis,DUMMY
+2026,Midwest,10,MW-10,Santa Clara,DUMMY
+2026,Midwest,11,MW-11,Miami (OH),DUMMY
+2026,Midwest,12,MW-12,Akron,DUMMY
+2026,Midwest,13,MW-13,Hofstra,DUMMY
+2026,Midwest,14,MW-14,Wright St.,DUMMY
+2026,Midwest,15,MW-15,Tennessee St.,DUMMY
+2026,Midwest,16,MW-16,Howard,DUMMY
+
